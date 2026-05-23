@@ -1,0 +1,6 @@
+{
+  "name": "Braking Systems Simulator",
+  "description": "Interactive SVG simulations of car hydraulic and train pneumatic air braking systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
