@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Locomotive Pneumatic Braking Simulator
 
-# Run and deploy your AI Studio app
+A small web simulator of a locomotive pneumatic air brake system. It shows how pressure changes in the brake pipe and brake cylinder move the brake shoe against the wheel. A hydraulic car brake module is included for comparison.
 
-This contains everything you need to run your app locally.
+## What is simulated
 
-View your app in AI Studio: https://ai.studio/apps/3bf34368-5424-490e-9097-0bdd17444b35
+- Driver's brake valve, brake pipe, auxiliary reservoir and air distributor states (charging and braking).
+- Brake cylinder piston, rigging, brake shoe and wheel motion with live pressure readouts.
+- Hydraulic car brake with pedal, master cylinder, caliper pistons and rotor.
+- Animated airflow and wheel rotation driven by a 0-100% slider.
+- Per-component explanations in Russian.
 
-## Run Locally
+## Stack
 
-**Prerequisites:**  Node.js
+React, TypeScript, Vite, Tailwind CSS, motion.
 
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
+
+The dev server runs at http://localhost:3000.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
